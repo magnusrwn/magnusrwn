@@ -13,7 +13,6 @@ Please note spelling is not my strong point.
 | Name | Type | Description | Status | Link |
 | :--- | :----:| :----: | :---: | ---: |
 | **Mycon** | **Project/ startup** | [product description coming soon...]| Building 🏗️| No Link (Private, for now) |
-| uni-sem-1 | Bin | A bin repository keeping all my university work (sems, labs, etc...)| NA/ Bin of info| [Link](https://github.com/magnusrwn/uni-sem-1) |
 | Dutoaocs | **Project** | Free open-source AI-assisted documentation generation & maintenance | Maintaining if-and-when ✅ | [Link](https://github.com/magnusrwn/dutoaocs) |
 | Flight Prediction Project | **Project** | Full-stack ML project that predicts future flight delays with no AI-generated code* | Completed ✅ | [Link](https://github.com/magnusrwn/flight_proj)|
 | Black Scholes Pricing Simulator | **(*old*) Project**| Calculates and graphs option contract value according to the Black Scholes model | Completed ✅ | [Link](https://github.com/magnusrwn/black_scholes_simulator) |
