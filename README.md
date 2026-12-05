@@ -1,8 +1,12 @@
 # Hello, I'm Magnus.
 
+I've got a full year of professioinal experience as a backend engineer at a startup, and I love building, modeling, maths and algorithms. Currently building `mycon`'s authentication systems, integrations, search engines, and automations.
+
+Please note spelling is not my strong point.
+
 `NOTE: I'm currently finishing all my semesters coursework. There will be a dip in commits, then hopefully a post-coursework boom`
 
-<ins>**Currently**</ins>: Building (CTO) MYCON (private repo, public soon), studying algorithms in C++, CSAPP all by the book -- mocking up relating projects (maths engines, insurance models), and *very* slowly iterating [Dutoaocs](https://github.com/magnusrwn/dutoaocs)
+<ins>**Currently**</ins>: Building (CTO) MYCON (private repo, public soon), studying algorithms in C++, CSAPP all by the book -- mocking up relating projects (maths engines, insurance models), looking to contribute to open source again, and *very* slowly iterating [Dutoaocs](https://github.com/magnusrwn/dutoaocs)
 >Note: 9.5/10 days where I have no commits, I am committing on LeetCode, see [here](https://leetcode.com/u/magnusrwn/), or studying maths/algorithms/C++ .
 
 ## 👨‍💻 Projects/ repos
