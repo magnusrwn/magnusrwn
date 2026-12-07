@@ -13,10 +13,10 @@ Please note spelling is not my strong point.
 | Name | Type | Description | Status | Link |
 | :--- | :----:| :----: | :---: | ---: |
 | **Mycon** | **Project/ startup** | [product description coming soon...]| Building 🏗️| No Link (Private, for now) |
-| Pi-Pico Compatible SMTP Library | **Open-Source Tool for Pi-Pico Development** | A hand-coded Pi-Pico-compatible SMTP library that can send emails using the SMTP. Built during a university project, and used as an exercise to improve my skills in networking, protocols, handshakes, and MicroPython/embedded systems development | Completed ✅ | [Link](https://github.com/magnusrwn/smtplib_microPython) |
+| Pi-Pico Compatible SMTP Library | **Open-Source Tool for Pi-Pico Development** | A hand-coded Pi-Pico-compatible SMTP library that can send emails using the SMTP. Built during a university project, and used as an exercise to improve my skills in networking, protocols, handshakes, and MicroPython/embedded systems development | Complete ✅ | [Link](https://github.com/magnusrwn/smtplib_microPython) |
 | Dutoaocs | **Project** | Free open-source AI-assisted documentation generation & maintenance | Maintaining if-and-when ✅ | [Link](https://github.com/magnusrwn/dutoaocs) |
-| Flight Prediction Project | **Project** | Full-stack ML project that predicts future flight delays with no AI-generated code* | Completed ✅ | [Link](https://github.com/magnusrwn/flight_proj)|
-| Black Scholes Pricing Simulator | **(*old*) Project**| Calculates and graphs option contract value according to the Black Scholes model | Completed ✅ | [Link](https://github.com/magnusrwn/black_scholes_simulator) |
+| Flight Prediction Project | **Project** | Full-stack ML project that predicts future flight delays with no AI-generated code* | Complete ✅ | [Link](https://github.com/magnusrwn/flight_proj)|
+| Black Scholes Pricing Simulator | **(*old*) Project**| Calculates and graphs option contract value according to the Black Scholes model | Complete ✅ | [Link](https://github.com/magnusrwn/black_scholes_simulator) |
 
 ## Open Source Contributions
 | Repo Name | Ticket Link | Description | Status |
