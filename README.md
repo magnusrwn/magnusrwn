@@ -26,8 +26,8 @@ Please note spelling is not my strong point.
 
 ![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=magnusrwn)
 ***
-## 🥞 Tech Stack/ Key Tech
-`Python` • `FastAPI` • `Flask` • `PostgreSQL` • `Tailwind CSS` • `TypeScript` • `React` • `Vite` • `Node.js` • `JavaScript` • `AWS` • `C++`
+## 🥞 Tech Stack/ Key Tech Skills
+`Python` • `FastAPI` • `Flask` • `PostgreSQL` • `Tailwind CSS` • `TypeScript` • `React` • `Vite` • `Node.js` • `JavaScript` • `AWS` • `C++` • `Java` • `Redis` • `Swift` • `Celery`
 
 Other msc tech skills:
-> pandas, scikit-learn, Amazon Selling Partner API, Amazon Advertising API, OAuth 2.0 integration, duckdb, Docker, Amazon Reporting APIs, testing
+> pandas, scikit-learn, Amazon Selling Partner API, Amazon Advertising API, OAuth 2.0 integration, duckdb, Docker, Amazon Reporting APIs, testing, authentication (JWT, reverse proxies, rate limiting, etc...)
